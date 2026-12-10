@@ -210,6 +210,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🔍 <a name="search-web"></a>Search & Web
 
+- <img src="https://ainews.pcfox.cn/icon.png" height="14"/> [AIDriveLab AI News](https://ainews.pcfox.cn/agent) - Remote, no-auth MCP server (`https://ainews.pcfox.cn/api/mcp`) for real-time bilingual AI industry news, hot-topic clusters, and daily briefings.
+
 > Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
 
 - <img src="https://cdn.simpleicons.org/puppeteer/00D8A2" height="14"/> [Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) - Browser automation for web scraping and interaction
